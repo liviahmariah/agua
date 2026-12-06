@@ -51,8 +51,15 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _AlturaOnda: 0.15
+    - _DistanciaEspuma: 0.25
+    - _ForcaDistorcao: 0.03
+    - _ProfundidadeMax: 1.5
     - _QueueControl: 0
     - _QueueOffset: 0
-    m_Colors: []
+    m_Colors:
+    - _CorProfunda: {r: 0, g: 0.26666668, b: 0.6666667, a: 1}
+    - _CorRasa: {r: 0, g: 0.8235294, b: 1, a: 1}
+    - _VelocidadeOnda: {r: 0.55, g: 0.55, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
