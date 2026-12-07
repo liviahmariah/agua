@@ -52,7 +52,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _AlturaOnda: 0.15
-    - _DistanciaEspuma: 0.25
+    - _DistanciaEspuma: 15
     - _ForcaDistorcao: 0.03
     - _ProfundidadeMax: 1.5
     - _QueueControl: 0
